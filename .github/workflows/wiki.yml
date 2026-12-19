@@ -17,7 +17,7 @@ jobs:
   sync:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Copy the pages to the SourceForge wiki
         env:
           SF_WIKI_TOKEN: ${{ secrets.SF_WIKI_TOKEN }}
